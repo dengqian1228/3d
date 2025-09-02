@@ -1,0 +1,8 @@
+[
+    {
+        "model": "gemini-2.0-flash",
+        "api_key": "AIzaSyBYeinwVqdA0pEvHRHeJIw8J6QfrpcS7sw",
+        "base_url":"https://generativelanguage.googleapis.com/v1beta/openai/",
+        "price" : [1e-4, 4e-4]
+    }
+]

@@ -1,0 +1,241 @@
+{
+    "LivingDiningRoom": {
+        "count": 6880,
+        "function": {
+            "support": 0.23284340103288215,
+            "storage": 0.08364024523272624,
+            "lighting": 0.11737727072029107,
+            "sit": 0.3557869398590466,
+            "sleep": 0.14531227674389263,
+            "eat": 0.06266224817244447,
+            "work": 0.002346047493187296,
+            "sanitary": 3.1570745529701346e-05
+        },
+        "main": [
+            "support",
+            "sit"
+        ]
+    },
+    "MasterBedroom": {
+        "count": 6741,
+        "function": {
+            "sleep": 0.602541964897596,
+            "storage": 0.30496102294106486,
+            "lighting": 0.045717137852272195,
+            "sit": 0.016389273267517972,
+            "support": 0.019656978014101396,
+            "sanitary": 0.007541077182421451,
+            "work": 0.0030885087640812573,
+            "eat": 0.00010403708094474062
+        },
+        "main": [
+            "sleep",
+            "storage"
+        ]
+    },
+    "MasterBathroom": {
+        "count": 902,
+        "function": {}
+    },
+    "ElderlyRoom": {
+        "count": 387,
+        "function": {
+            "lighting": 0.04892981297103333,
+            "sleep": 0.6287675587239391,
+            "storage": 0.2993536585691197,
+            "sit": 0.007967874288947192,
+            "support": 0.011640609232411208,
+            "sanitary": 0.000483210290922408,
+            "work": 0.0025209632866372987,
+            "eat": 0.0003363126369897282
+        },
+        "main": [
+            "sleep",
+            "storage"
+        ]
+    },
+    "CloakRoom": {
+        "count": 329,
+        "function": {}
+    },
+    "SecondBathroom": {
+        "count": 444,
+        "function": {}
+    },
+    "Kitchen": {
+        "count": 8553,
+        "function": {}
+    },
+    "Balcony": {
+        "count": 8707,
+        "function": {}
+    },
+    "Aisle": {
+        "count": 3688,
+        "function": {}
+    },
+    "SecondBedroom": {
+        "count": 5218,
+        "function": {
+            "sleep": 0.5832418938603329,
+            "storage": 0.3090029436724366,
+            "support": 0.019061166040781796,
+            "sit": 0.0157410038189528,
+            "lighting": 0.04739964914993642,
+            "work": 0.016363974138421306,
+            "eat": 0.0034771577063167545,
+            "sanitary": 0.005712211612821579
+        },
+        "main": [
+            "sleep",
+            "storage"
+        ]
+    },
+    "Bedroom": {
+        "count": 5471,
+        "function": {
+            "storage": 0.29903391704931265,
+            "sleep": 0.5917363345706668,
+            "support": 0.02159169353083531,
+            "lighting": 0.05127054928596122,
+            "sit": 0.01911446202476156,
+            "sanitary": 0.005319830533261997,
+            "work": 0.011193409337103328,
+            "eat": 0.0007398036680972635
+        },
+        "main": [
+            "storage",
+            "sleep"
+        ]
+    },
+    "Hallway": {
+        "count": 1629,
+        "function": {}
+    },
+    "Corridor": {
+        "count": 799,
+        "function": {}
+    },
+    "KidsRoom": {
+        "count": 2196,
+        "function": {
+            "sleep": 0.6145794719975951,
+            "storage": 0.2177536359423886,
+            "lighting": 0.03974992386055583,
+            "work": 0.031093992576608245,
+            "support": 0.0223690253832092,
+            "sit": 0.05888223805048319,
+            "sanitary": 0.013831294299151519,
+            "eat": 0.00174041789000855
+        },
+        "main": [
+            "sleep",
+            "storage"
+        ]
+    },
+    "Library": {
+        "count": 2524,
+        "function": {
+            "work": 0.16578056174226116,
+            "support": 0.08085184970801801,
+            "storage": 0.5710883668122968,
+            "lighting": 0.0705644141616182,
+            "sit": 0.08171076686923182,
+            "sanitary": 0.0022881699075732787,
+            "sleep": 0.026082278545697574,
+            "eat": 0.001633592253302906
+        },
+        "main": [
+            "work",
+            "storage"
+        ]
+    },
+    "LivingRoom": {
+        "count": 2975,
+        "function": {
+            "sit": 0.3445729858170733,
+            "sleep": 0.16889935884324406,
+            "support": 0.2299036819570254,
+            "eat": 0.03841941546349474,
+            "storage": 0.10130184201828325,
+            "lighting": 0.11508763642839244,
+            "work": 0.0016057741829906503,
+            "sanitary": 0.00020930528949619984
+        },
+        "main": [
+            "sit",
+            "sleep",
+            "support"
+        ]
+    },
+    "Bathroom": {
+        "count": 3463,
+        "function": {}
+    },
+    "DiningRoom": {
+        "count": 938,
+        "function": {
+            "storage": 0.09833326503874214,
+            "support": 0.2498669970564725,
+            "eat": 0.16770025940521288,
+            "sit": 0.36388218589919685,
+            "lighting": 0.11544096423324673,
+            "sleep": 0.003423436299376009,
+            "work": 0.0008792707162350556,
+            "sanitary": 0.0004736213515178108
+        },
+        "main": [
+            "support",
+            "eat",
+            "sit"
+        ]
+    },
+    "Lounge": {
+        "count": 141,
+        "function": {}
+    },
+    "StorageRoom": {
+        "count": 217,
+        "function": {}
+    },
+    "LaundryRoom": {
+        "count": 327,
+        "function": {}
+    },
+    "Terrace": {
+        "count": 38,
+        "function": {}
+    },
+    "EquipmentRoom": {
+        "count": 26,
+        "function": {}
+    },
+    "NannyRoom": {
+        "count": 28,
+        "function": {
+            "support": 0.11106646876204004,
+            "lighting": 0.024263789756975143,
+            "sleep": 0.8221948038623357,
+            "storage": 0.04247493761864906
+        },
+        "main": [
+            "sleep"
+        ]
+    },
+    "Courtyard": {
+        "count": 12,
+        "function": {}
+    },
+    "Auditorium": {
+        "count": 18,
+        "function": {}
+    },
+    "Stairwell": {
+        "count": 8,
+        "function": {}
+    },
+    "Garage": {
+        "count": 1,
+        "function": {}
+    }
+}

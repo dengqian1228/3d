@@ -1,0 +1,1854 @@
+{
+    "Window": {
+        "Wine Cabinet": {
+            "distance": [
+                2.372272883331985,
+                4.5004251392029815
+            ]
+        },
+        "Bookcase / jewelry Armoire": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Desk": {
+            "distance": [
+                1.319305842325638,
+                2.0192392046209493
+            ]
+        },
+        "Shelf": {
+            "distance": [
+                2.1905570585035514,
+                3.3957330859029007
+            ]
+        },
+        "Kids Bed": {
+            "distance": [
+                2.1126318038173646,
+                2.618580306358163
+            ]
+        },
+        "Round End Table": {
+            "distance": [
+                3.1430324978619035,
+                5.253829145333316
+            ]
+        }
+    },
+    "Door": {
+        "Desk": {
+            "distance": [
+                2.3523555149062143,
+                2.9075106320271176
+            ]
+        },
+        "Shelf": {
+            "angle": [
+                0,
+                1,
+                0,
+                0
+            ]
+        },
+        "Classic Chinese Chair": {
+            "angle": [
+                0,
+                0,
+                1,
+                0
+            ]
+        }
+    },
+    "Coffee Table": {
+        "King-size Bed": {
+            "distance": [
+                1.8969628376713723,
+                2.8714858801511696
+            ]
+        },
+        "Wardrobe": {
+            "angle": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "distance": [
+                3.253813476638215,
+                4.4453163398899225
+            ]
+        },
+        "Wine Cabinet": {
+            "angle": [
+                0,
+                0,
+                1,
+                0
+            ]
+        },
+        "Bookcase / jewelry Armoire": {
+            "distance": [
+                3.1167131795368723,
+                4.457882172615492
+            ]
+        },
+        "Footstool / Sofastool / Bed End Stool / Stool": {
+            "distance": [
+                1.2937475949356758,
+                1.5779800074235897
+            ]
+        },
+        "Barstool": {
+            "angle": [
+                0,
+                0,
+                1,
+                0
+            ],
+            "distance": [
+                4.067168592568091,
+                4.689611119163093
+            ]
+        }
+    },
+    "Three-seat / Multi-seat Sofa": {
+        "Coffee Table": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "TV Stand": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Lounge Chair / Cafe Chair / Office Chair": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "armchair": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Loveseat Sofa": {
+            "distance": [
+                1.802506405095937,
+                2.1916719518035
+            ]
+        },
+        "Footstool / Sofastool / Bed End Stool / Stool": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                1.8387472074807025,
+                2.064159235810984
+            ]
+        }
+    },
+    "TV Stand": {
+        "Coffee Table": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Three-seat / Multi-seat Sofa": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Lounge Chair / Cafe Chair / Office Chair": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Drawer Chest / Corner cabinet": {
+            "angle": [
+                0,
+                1,
+                0,
+                0
+            ]
+        },
+        "King-size Bed": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Nightstand": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "armchair": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Loveseat Sofa": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Single bed": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.2619165819519065,
+                2.7280664190440413
+            ]
+        },
+        "Dressing Table": {
+            "angle": [
+                0,
+                1,
+                0,
+                0
+            ],
+            "distance": [
+                2.136791437720512,
+                3.1035915615972156
+            ]
+        },
+        "Footstool / Sofastool / Bed End Stool / Stool": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                1.8934394499473168,
+                2.558651116018119
+            ]
+        },
+        "L-shaped Sofa": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.2745018191726922,
+                2.655277677778268
+            ]
+        },
+        "Barstool": {
+            "distance": [
+                4.005450669266185,
+                4.4437784264794065
+            ]
+        }
+    },
+    "Lounge Chair / Cafe Chair / Office Chair": {
+        "Three-seat / Multi-seat Sofa": {
+            "angle": [
+                0,
+                0,
+                1,
+                0
+            ]
+        },
+        "Dining Chair": {
+            "angle": [
+                0,
+                1,
+                0,
+                0
+            ]
+        },
+        "King-size Bed": {
+            "distance": [
+                1.8548507690696485,
+                2.4089722412738066
+            ]
+        },
+        "Nightstand": {
+            "distance": [
+                2.0847804511115866,
+                3.3785227550772783
+            ]
+        },
+        "Wardrobe": {
+            "distance": [
+                3.309232416816581,
+                4.600796420083177
+            ]
+        },
+        "Sideboard / Side Cabinet / Console table": {
+            "distance": [
+                2.8408946232607826,
+                4.587281709607893
+            ]
+        },
+        "Desk": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Loveseat Sofa": {
+            "distance": [
+                2.2860497756145564,
+                3.189289689327992
+            ]
+        },
+        "Dressing Table": {
+            "distance": [
+                1.3494439497878012,
+                3.116788293264702
+            ]
+        },
+        "Footstool / Sofastool / Bed End Stool / Stool": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                1.3138223970226957,
+                1.800091911548495
+            ]
+        },
+        "Kids Bed": {
+            "angle": [
+                0,
+                0,
+                1,
+                0
+            ],
+            "distance": [
+                1.4940073818778261,
+                1.9047428386986436
+            ]
+        },
+        "Children Cabinet": {
+            "angle": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "distance": [
+                2.117525131642924,
+                2.672048544956158
+            ]
+        }
+    },
+    "Dining Chair": {
+        "Dining Table": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Drawer Chest / Corner cabinet": {
+            "distance": [
+                2.1725218580949437,
+                3.1428414030967864
+            ]
+        },
+        "King-size Bed": {
+            "angle": [
+                0,
+                1,
+                0,
+                0
+            ],
+            "distance": [
+                1.9641958508152735,
+                2.399997373378362
+            ]
+        },
+        "Wardrobe": {
+            "angle": [
+                0,
+                1,
+                0,
+                0
+            ],
+            "distance": [
+                2.9170398364141654,
+                4.419679304129562
+            ]
+        },
+        "Wine Cabinet": {
+            "distance": [
+                1.7895628091229092,
+                2.5818154006272698
+            ]
+        },
+        "Desk": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Children Cabinet": {
+            "distance": [
+                2.66346725692808,
+                3.4655103242861824
+            ]
+        },
+        "Round End Table": {
+            "angle": [
+                0,
+                1,
+                0,
+                0
+            ]
+        }
+    },
+    "Dining Table": {
+        "Drawer Chest / Corner cabinet": {
+            "distance": [
+                2.1963416904462574,
+                3.072830367541291
+            ]
+        },
+        "Nightstand": {
+            "distance": [
+                3.4727137566955353,
+                5.524257486988107
+            ]
+        },
+        "armchair": {
+            "distance": [
+                3.3461098938555254,
+                5.226847876027154
+            ]
+        }
+    },
+    "Drawer Chest / Corner cabinet": {
+        "Coffee Table": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Lounge Chair / Cafe Chair / Office Chair": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Dining Chair": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.1725218580949437,
+                3.1428414030967864
+            ]
+        },
+        "Dining Table": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.1963416904462574,
+                3.072830367541291
+            ]
+        },
+        "King-size Bed": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.1029717850345313,
+                2.611296945551581
+            ]
+        },
+        "Nightstand": {
+            "distance": [
+                2.623737927412327,
+                3.883987355488729
+            ]
+        },
+        "Wardrobe": {
+            "angle": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "distance": [
+                2.7263201199246367,
+                3.628218429180383
+            ]
+        },
+        "Sideboard / Side Cabinet / Console table": {
+            "distance": [
+                2.9887698319738085,
+                3.7443394855260026
+            ]
+        },
+        "Corner/Side Table": {
+            "angle": [
+                0,
+                1,
+                0,
+                0
+            ]
+        },
+        "armchair": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Footstool / Sofastool / Bed End Stool / Stool": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                3.5756963948389435,
+                5.406345833819521
+            ]
+        }
+    },
+    "King-size Bed": {
+        "Coffee Table": {
+            "distance": [
+                1.8969628376713723,
+                2.8714858801511696
+            ]
+        },
+        "TV Stand": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Lounge Chair / Cafe Chair / Office Chair": {
+            "distance": [
+                1.8548507690696485,
+                2.4089722412738066
+            ]
+        },
+        "Dining Chair": {
+            "distance": [
+                1.9641958508152735,
+                2.399997373378362
+            ]
+        },
+        "Drawer Chest / Corner cabinet": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.1029717850345313,
+                2.611296945551581
+            ]
+        },
+        "Bookcase / jewelry Armoire": {
+            "distance": [
+                1.8409826410405554,
+                2.267116376377811
+            ]
+        },
+        "Desk": {
+            "distance": [
+                2.0022097000106704,
+                2.6428457030205985
+            ]
+        },
+        "Shelf": {
+            "distance": [
+                2.065323028208066,
+                2.4781835307008673
+            ]
+        },
+        "Dressing Table": {
+            "angle": [
+                0,
+                0,
+                0,
+                1
+            ]
+        },
+        "Footstool / Sofastool / Bed End Stool / Stool": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Dressing Chair": {
+            "distance": [
+                2.053859021970711,
+                2.9307400721232173
+            ]
+        },
+        "Children Cabinet": {
+            "distance": [
+                2.0609825897174696,
+                2.5534710936246547
+            ]
+        },
+        "Round End Table": {
+            "angle": [
+                0,
+                1,
+                0,
+                0
+            ]
+        }
+    },
+    "Nightstand": {
+        "TV Stand": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Lounge Chair / Cafe Chair / Office Chair": {
+            "distance": [
+                2.0847804511115866,
+                3.3785227550772783
+            ]
+        },
+        "Dining Table": {
+            "distance": [
+                3.4727137566955353,
+                5.524257486988107
+            ]
+        },
+        "Drawer Chest / Corner cabinet": {
+            "distance": [
+                2.623737927412327,
+                3.883987355488729
+            ]
+        },
+        "Sideboard / Side Cabinet / Console table": {
+            "angle": [
+                0,
+                1,
+                0,
+                0
+            ]
+        },
+        "Corner/Side Table": {
+            "distance": [
+                1.813861490298693,
+                2.6181554376954614
+            ]
+        },
+        "Desk": {
+            "distance": [
+                2.8262916656294124,
+                3.756399393887114
+            ]
+        },
+        "Shelf": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.9221190079967174,
+                3.708143645752621
+            ]
+        },
+        "Dressing Table": {
+            "distance": [
+                2.7971677454317287,
+                4.0671402694072585
+            ]
+        },
+        "Dressing Chair": {
+            "distance": [
+                3.0469594274429745,
+                3.9914121159695144
+            ]
+        },
+        "Children Cabinet": {
+            "distance": [
+                2.168322123322114,
+                3.7599156683119546
+            ]
+        },
+        "Round End Table": {
+            "distance": [
+                2.9860612302020773,
+                4.173278909301272
+            ]
+        }
+    },
+    "Wardrobe": {
+        "Window": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Coffee Table": {
+            "distance": [
+                3.253813476638215,
+                4.4453163398899225
+            ]
+        },
+        "Lounge Chair / Cafe Chair / Office Chair": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                3.309232416816581,
+                4.600796420083177
+            ]
+        },
+        "Dining Chair": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.9170398364141654,
+                4.419679304129562
+            ]
+        },
+        "Drawer Chest / Corner cabinet": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.7263201199246367,
+                3.628218429180383
+            ]
+        },
+        "King-size Bed": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Nightstand": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Corner/Side Table": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Desk": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.75519484022177,
+                4.3247418099708685
+            ]
+        },
+        "Shelf": {
+            "angle": [
+                0,
+                1,
+                0,
+                0
+            ],
+            "distance": [
+                2.581215734580713,
+                4.364605597489992
+            ]
+        },
+        "Single bed": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                1.8445833294670764,
+                2.096530784081212
+            ]
+        },
+        "Dressing Table": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.3554673530097956,
+                3.5252025762186507
+            ]
+        },
+        "Footstool / Sofastool / Bed End Stool / Stool": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Kids Bed": {
+            "distance": [
+                1.797862451849848,
+                2.415735809660434
+            ]
+        },
+        "Dressing Chair": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                3.154126650148131,
+                4.024951272096473
+            ]
+        },
+        "Round End Table": {
+            "distance": [
+                1.8016387352926635,
+                3.02662732574363
+            ]
+        }
+    },
+    "Wine Cabinet": {
+        "Window": {
+            "distance": [
+                2.372272883331985,
+                4.5004251392029815
+            ]
+        },
+        "Dining Chair": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                1.7895628091229092,
+                2.5818154006272698
+            ]
+        },
+        "Dining Table": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        }
+    },
+    "Sideboard / Side Cabinet / Console table": {
+        "Lounge Chair / Cafe Chair / Office Chair": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.8408946232607826,
+                4.587281709607893
+            ]
+        },
+        "Dining Chair": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Dining Table": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Drawer Chest / Corner cabinet": {
+            "distance": [
+                2.9887698319738085,
+                3.7443394855260026
+            ]
+        },
+        "Nightstand": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Bookcase / jewelry Armoire": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.37656794157276,
+                3.1614391688999115
+            ]
+        },
+        "Footstool / Sofastool / Bed End Stool / Stool": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.903506912063161,
+                4.114933516170257
+            ]
+        }
+    },
+    "Corner/Side Table": {
+        "Drawer Chest / Corner cabinet": {
+            "angle": [
+                0,
+                0,
+                0,
+                1
+            ]
+        },
+        "Nightstand": {
+            "distance": [
+                1.813861490298693,
+                2.6181554376954614
+            ]
+        },
+        "Bookcase / jewelry Armoire": {
+            "distance": [
+                2.670817361902078,
+                4.282517221233791
+            ]
+        }
+    },
+    "armchair": {
+        "Coffee Table": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Dining Table": {
+            "distance": [
+                3.3461098938555254,
+                5.226847876027154
+            ]
+        },
+        "Footstool / Sofastool / Bed End Stool / Stool": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.303896177531001,
+                2.8719671885544655
+            ]
+        },
+        "L-shaped Sofa": {
+            "distance": [
+                3.12425359459888,
+                4.338353785016498
+            ]
+        }
+    },
+    "Bookcase / jewelry Armoire": {
+        "Coffee Table": {
+            "distance": [
+                3.1167131795368723,
+                4.457882172615492
+            ]
+        },
+        "Lounge Chair / Cafe Chair / Office Chair": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Dining Chair": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Dining Table": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "King-size Bed": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                1.8409826410405554,
+                2.267116376377811
+            ]
+        },
+        "Nightstand": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Sideboard / Side Cabinet / Console table": {
+            "distance": [
+                2.37656794157276,
+                3.1614391688999115
+            ]
+        },
+        "Corner/Side Table": {
+            "distance": [
+                2.670817361902078,
+                4.282517221233791
+            ]
+        },
+        "Desk": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                1.6553014507831252,
+                2.0254004723785806
+            ]
+        },
+        "Loveseat Sofa": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                3.0032419587736436,
+                4.583893358919569
+            ]
+        },
+        "Footstool / Sofastool / Bed End Stool / Stool": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.665518176515091,
+                3.591306153413967
+            ]
+        }
+    },
+    "Desk": {
+        "Window": {
+            "distance": [
+                1.319305842325638,
+                2.0192392046209493
+            ]
+        },
+        "Door": {
+            "distance": [
+                2.3523555149062143,
+                2.9075106320271176
+            ]
+        },
+        "Lounge Chair / Cafe Chair / Office Chair": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Dining Chair": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "King-size Bed": {
+            "distance": [
+                2.0022097000106704,
+                2.6428457030205985
+            ]
+        },
+        "Nightstand": {
+            "distance": [
+                2.8262916656294124,
+                3.756399393887114
+            ]
+        },
+        "Wardrobe": {
+            "distance": [
+                2.75519484022177,
+                4.3247418099708685
+            ]
+        },
+        "Bookcase / jewelry Armoire": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                1.6553014507831252,
+                2.0254004723785806
+            ]
+        },
+        "Shelf": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                1.679372632590601,
+                1.9507584754777172
+            ]
+        },
+        "Kids Bed": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Children Cabinet": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        }
+    },
+    "Shelf": {
+        "Window": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.1905570585035514,
+                3.3957330859029007
+            ]
+        },
+        "Door": {
+            "angle": [
+                0,
+                0,
+                0,
+                1
+            ]
+        },
+        "King-size Bed": {
+            "distance": [
+                2.065323028208066,
+                2.4781835307008673
+            ]
+        },
+        "Nightstand": {
+            "distance": [
+                2.9221190079967174,
+                3.708143645752621
+            ]
+        },
+        "Wardrobe": {
+            "angle": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "distance": [
+                2.581215734580713,
+                4.364605597489992
+            ]
+        },
+        "Desk": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                1.679372632590601,
+                1.9507584754777172
+            ]
+        }
+    },
+    "Loveseat Sofa": {
+        "Coffee Table": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Three-seat / Multi-seat Sofa": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                1.802506405095937,
+                2.1916719518035
+            ]
+        },
+        "TV Stand": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Lounge Chair / Cafe Chair / Office Chair": {
+            "distance": [
+                2.2860497756145564,
+                3.189289689327992
+            ]
+        },
+        "Sideboard / Side Cabinet / Console table": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "armchair": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Bookcase / jewelry Armoire": {
+            "distance": [
+                3.0032419587736436,
+                4.583893358919569
+            ]
+        },
+        "Footstool / Sofastool / Bed End Stool / Stool": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                1.7810006206010218,
+                2.232339681182318
+            ]
+        }
+    },
+    "Single bed": {
+        "Door": {
+            "angle": [
+                0,
+                0,
+                0,
+                1
+            ]
+        },
+        "TV Stand": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.2619165819519065,
+                2.7280664190440413
+            ]
+        },
+        "Wardrobe": {
+            "distance": [
+                1.8445833294670764,
+                2.096530784081212
+            ]
+        }
+    },
+    "Dressing Table": {
+        "TV Stand": {
+            "angle": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "distance": [
+                2.136791437720512,
+                3.1035915615972156
+            ]
+        },
+        "Lounge Chair / Cafe Chair / Office Chair": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                1.3494439497878012,
+                3.116788293264702
+            ]
+        },
+        "King-size Bed": {
+            "angle": [
+                0,
+                1,
+                0,
+                0
+            ]
+        },
+        "Nightstand": {
+            "distance": [
+                2.7971677454317287,
+                4.0671402694072585
+            ]
+        },
+        "Wardrobe": {
+            "distance": [
+                2.3554673530097956,
+                3.5252025762186507
+            ]
+        },
+        "Dressing Chair": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                0.30861397756600156,
+                0.4734769461244254
+            ]
+        }
+    },
+    "Footstool / Sofastool / Bed End Stool / Stool": {
+        "Coffee Table": {
+            "distance": [
+                1.2937475949356758,
+                1.5779800074235897
+            ]
+        },
+        "Three-seat / Multi-seat Sofa": {
+            "distance": [
+                1.8387472074807025,
+                2.064159235810984
+            ]
+        },
+        "TV Stand": {
+            "distance": [
+                1.8934394499473168,
+                2.558651116018119
+            ]
+        },
+        "Lounge Chair / Cafe Chair / Office Chair": {
+            "angle": [
+                0,
+                0,
+                1,
+                0
+            ],
+            "distance": [
+                1.3138223970226957,
+                1.800091911548495
+            ]
+        },
+        "Drawer Chest / Corner cabinet": {
+            "distance": [
+                3.5756963948389435,
+                5.406345833819521
+            ]
+        },
+        "King-size Bed": {
+            "angle": [
+                0,
+                0,
+                1,
+                0
+            ]
+        },
+        "Wardrobe": {
+            "angle": [
+                0,
+                1,
+                0,
+                0
+            ]
+        },
+        "Sideboard / Side Cabinet / Console table": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.903506912063161,
+                4.114933516170257
+            ]
+        },
+        "armchair": {
+            "distance": [
+                2.303896177531001,
+                2.8719671885544655
+            ]
+        },
+        "Bookcase / jewelry Armoire": {
+            "distance": [
+                2.665518176515091,
+                3.591306153413967
+            ]
+        },
+        "Loveseat Sofa": {
+            "distance": [
+                1.7810006206010218,
+                2.232339681182318
+            ]
+        },
+        "L-shaped Sofa": {
+            "angle": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "distance": [
+                1.9227956479278665,
+                2.2245535425885476
+            ]
+        }
+    },
+    "L-shaped Sofa": {
+        "Window": {
+            "angle": [
+                0,
+                0,
+                0,
+                1
+            ]
+        },
+        "Coffee Table": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "TV Stand": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.2745018191726922,
+                2.655277677778268
+            ]
+        },
+        "Dining Chair": {
+            "angle": [
+                0,
+                0,
+                0,
+                1
+            ]
+        },
+        "Dining Table": {
+            "angle": [
+                0,
+                0,
+                0,
+                1
+            ]
+        },
+        "armchair": {
+            "distance": [
+                3.12425359459888,
+                4.338353785016498
+            ]
+        },
+        "Footstool / Sofastool / Bed End Stool / Stool": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                1.9227956479278665,
+                2.2245535425885476
+            ]
+        }
+    },
+    "Kids Bed": {
+        "Window": {
+            "distance": [
+                2.1126318038173646,
+                2.618580306358163
+            ]
+        },
+        "Lounge Chair / Cafe Chair / Office Chair": {
+            "distance": [
+                1.4940073818778261,
+                1.9047428386986436
+            ]
+        },
+        "Wardrobe": {
+            "angle": [
+                0,
+                1,
+                0,
+                0
+            ],
+            "distance": [
+                1.797862451849848,
+                2.415735809660434
+            ]
+        },
+        "Children Cabinet": {
+            "distance": [
+                1.7968581627443647,
+                2.24665470825134
+            ]
+        }
+    },
+    "Dressing Chair": {
+        "King-size Bed": {
+            "distance": [
+                2.053859021970711,
+                2.9307400721232173
+            ]
+        },
+        "Nightstand": {
+            "distance": [
+                3.0469594274429745,
+                3.9914121159695144
+            ]
+        },
+        "Wardrobe": {
+            "angle": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "distance": [
+                3.154126650148131,
+                4.024951272096473
+            ]
+        },
+        "Dressing Table": {
+            "distance": [
+                0.30861397756600156,
+                0.4734769461244254
+            ]
+        }
+    },
+    "Bunk Bed": {},
+    "Children Cabinet": {
+        "Window": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Lounge Chair / Cafe Chair / Office Chair": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.117525131642924,
+                2.672048544956158
+            ]
+        },
+        "Dining Chair": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.66346725692808,
+                3.4655103242861824
+            ]
+        },
+        "King-size Bed": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.0609825897174696,
+                2.5534710936246547
+            ]
+        },
+        "Nightstand": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                2.168322123322114,
+                3.7599156683119546
+            ]
+        },
+        "Desk": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Kids Bed": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ],
+            "distance": [
+                1.7968581627443647,
+                2.24665470825134
+            ]
+        }
+    },
+    "Classic Chinese Chair": {
+        "Door": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        }
+    },
+    "Round End Table": {
+        "Window": {
+            "distance": [
+                3.1430324978619035,
+                5.253829145333316
+            ]
+        },
+        "Dining Chair": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "King-size Bed": {
+            "angle": [
+                1,
+                0,
+                0,
+                0
+            ]
+        },
+        "Nightstand": {
+            "distance": [
+                2.9860612302020773,
+                4.173278909301272
+            ]
+        },
+        "Wardrobe": {
+            "angle": [
+                0,
+                0,
+                0,
+                1
+            ],
+            "distance": [
+                1.8016387352926635,
+                3.02662732574363
+            ]
+        }
+    },
+    "Barstool": {
+        "Coffee Table": {
+            "angle": [
+                0,
+                1,
+                0,
+                0
+            ],
+            "distance": [
+                4.067168592568091,
+                4.689611119163093
+            ]
+        },
+        "TV Stand": {
+            "distance": [
+                4.005450669266185,
+                4.4437784264794065
+            ]
+        },
+        "Dining Table": {
+            "angle": [
+                0,
+                0,
+                1,
+                0
+            ]
+        }
+    },
+    "Chaise Longue Sofa": {}
+}

@@ -1,0 +1,223 @@
+{
+    "Window": {
+        "count": 111082,
+        "function": {}
+    },
+    "Door": {
+        "count": 243752,
+        "function": {}
+    },
+    "Coffee Table": {
+        "count": 21486,
+        "function": {
+            "support": 1
+        }
+    },
+    "Nightstand": {
+        "count": 51040,
+        "function": {
+            "storage": 1
+        }
+    },
+    "TV Stand": {
+        "count": 23684,
+        "function": {
+            "support": 0.7,
+            "storage": 0.3
+        }
+    },
+    "Corner/Side Table": {
+        "count": 18886,
+        "function": {
+            "support": 1
+        }
+    },
+    "armchair": {
+        "count": 14796,
+        "function": {
+            "sit": 1
+        }
+    },
+    "Sideboard / Side Cabinet / Console table": {
+        "count": 12587,
+        "function": {
+            "support": 1
+        }
+    },
+    "Three-seat / Multi-seat Sofa": {
+        "count": 12753,
+        "function": {
+            "sit": 0.5,
+            "sleep": 0.5
+        }
+    },
+    "Loveseat Sofa": {
+        "count": 5292,
+        "function": {
+            "sit": 0.5,
+            "sleep": 0.5
+        }
+    },
+    "Dining Chair": {
+        "count": 78096,
+        "function": {
+            "sit": 1
+        }
+    },
+    "Dining Table": {
+        "count": 18516,
+        "function": {
+            "support": 0.5,
+            "eat": 0.5
+        }
+    },
+    "Single bed": {
+        "count": 5160,
+        "function": {
+            "sleep": 1
+        }
+    },
+    "Wardrobe": {
+        "count": 33441,
+        "function": {
+            "storage": 1
+        }
+    },
+    "Drawer Chest / Corner cabinet": {
+        "count": 6973,
+        "function": {
+            "storage": 1
+        }
+    },
+    "King-size Bed": {
+        "count": 29316,
+        "function": {
+            "sleep": 1
+        }
+    },
+    "Lounge Chair / Cafe Chair / Office Chair": {
+        "count": 13720,
+        "function": {
+            "sit": 1
+        }
+    },
+    "Bookcase / jewelry Armoire": {
+        "count": 16778,
+        "function": {
+            "storage": 1
+        }
+    },
+    "Desk": {
+        "count": 9088,
+        "function": {
+            "work": 0.7,
+            "support": 0.3
+        }
+    },
+    "Dressing Table": {
+        "count": 4190,
+        "function": {
+            "support": 0.1,
+            "sanitary": 0.8,
+            "storage": 0.1
+        }
+    },
+    "Round End Table": {
+        "count": 1654,
+        "function": {
+            "support": 1
+        }
+    },
+    "Kids Bed": {
+        "count": 3469,
+        "function": {
+            "sleep": 1
+        }
+    },
+    "Footstool / Sofastool / Bed End Stool / Stool": {
+        "count": 7659,
+        "function": {
+            "sit": 1
+        }
+    },
+    "Wine Cabinet": {
+        "count": 2314,
+        "function": {
+            "storage": 1
+        }
+    },
+    "Shelf": {
+        "count": 2299,
+        "function": {
+            "storage": 1
+        }
+    },
+    "Children Cabinet": {
+        "count": 4453,
+        "function": {
+            "storage": 1
+        }
+    },
+    "Bunk Bed": {
+        "count": 606,
+        "function": {
+            "sleep": 1
+        }
+    },
+    "L-shaped Sofa": {
+        "count": 2328,
+        "function": {
+            "sit": 0.5,
+            "sleep": 0.5
+        }
+    },
+    "Dressing Chair": {
+        "count": 1269,
+        "function": {
+            "sanitary": 0.8,
+            "sit": 0.2
+        }
+    },
+    "Classic Chinese Chair": {
+        "count": 852,
+        "function": {
+            "sit": 1
+        }
+    },
+    "Barstool": {
+        "count": 640,
+        "function": {
+            "sit": 1
+        }
+    },
+    "Chaise Longue Sofa": {
+        "count": 70,
+        "function": {
+            "sleep": 1
+        }
+    },
+    "Lazy Sofa": {
+        "count": 117,
+        "function": {
+            "sleep": 1
+        }
+    },
+    "Pendant Lamp": {
+        "count": 34698,
+        "function": {
+            "lighting": 1
+        }
+    },
+    "Bed Frame": {
+        "count": 64,
+        "function": {
+            "sleep": 1
+        }
+    },
+    "Ceiling Lamp": {
+        "count": 10554,
+        "function": {
+            "lighting":1
+        }
+    }
+}
